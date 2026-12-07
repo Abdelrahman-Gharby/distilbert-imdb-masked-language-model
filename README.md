@@ -110,6 +110,4 @@ Potential improvements include expanding the training dataset, optimizing hyperp
 
 **Abdulrahman Mostafa**
 
-Computer Science and Artificial Intelligence Graduate — Cairo University
-
 [Hugging Face Profile](https://huggingface.co/Gharby)
